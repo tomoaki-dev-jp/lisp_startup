@@ -1,0 +1,39 @@
+# Quicklisp
+.quicklisp/
+quicklisp/
+
+# SBCL
+*.fasl
+*.o
+*.so
+
+# Editors
+.vscode/
+lisp_code/.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker
+.dockerignore
+
+# Temp
+/tmp/
+*.tmp
+
+# SBCL - fasl だけ除外（.lisp は入れる）
+*.fasl
+*.o
+*.so
+
+# .vscode は無視（コンテナ内に閉じ込めてるからそもそも出ない）
+.vscode/
+lisp_code/.vscode/
+lisp_code/*.fasl
+
+# その他...
